@@ -1,7 +1,12 @@
 [gd_scene format=3 uid="uid://1sndk1u16ba0"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pft38"]
-bg_color = Color(0.90328264, 0.8964123, 0.86076367, 1)
+[ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
+bg_color = Color(0.91220874, 0.34408328, 0.33251745, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tn5n"]
+bg_color = Color(0.86072, 0.8587544, 0.8237743, 1)
 
 [node name="Control" type="Control" unique_id=1065490410]
 layout_mode = 3
@@ -13,6 +18,7 @@ offset_bottom = 40.0
 layout_mode = 0
 offset_right = 400.0
 offset_bottom = 400.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
 
 [node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=824671501]
 layout_mode = 1
@@ -30,178 +36,182 @@ metadata/_edit_use_anchors_ = true
 [node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732]
 layout_mode = 2
 columns = 5
+script = ExtResource("1_fb4eq")
 
-[node name="Panel" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1108093916]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1978019697]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel2" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=604843251]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button2" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=900571899]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel3" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1179901324]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button3" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=44360188]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel4" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1092975781]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button4" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1945465803]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel5" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=797167364]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button5" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=573309656]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+text = "
+"
 
-[node name="Panel6" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1097921936]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button6" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1028296124]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel7" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=93492931]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button7" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1025639879]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel8" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=913658513]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button8" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=876584064]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel9" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=948093478]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button9" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1511756411]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel10" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2058280736]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button10" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1309491892]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel11" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=576705796]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button15" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1744758020]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel12" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1045140605]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button16" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=885714486]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel13" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=356541706]
-custom_minimum_size = Vector2(8, 8)
+[node name="Free space" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1350127203]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
+text = "Free
+Space"
 
-[node name="Panel14" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=621262375]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button18" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1956717391]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel15" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1440586972]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button19" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=200829137]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel16" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1537105173]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button20" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1960280516]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel17" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=305039067]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button21" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1109309835]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel18" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=493881326]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button22" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=480924247]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel19" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1738680201]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button23" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=975044649]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel20" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2062783432]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button24" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1983933128]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel21" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1665356271]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button11" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=941991438]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel22" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1037336932]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button25" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1543086328]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel23" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1707441859]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button12" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1428709136]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel24" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=156468890]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button13" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1118874077]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
 
-[node name="Panel25" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=107704047]
-custom_minimum_size = Vector2(8, 8)
+[node name="Button14" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=896025660]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_8tn5n")
