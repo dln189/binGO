@@ -9,13 +9,13 @@ func _ready() -> void:
 	
 	for i in range(5):
 		gennumbers()
+		var number = gennumbers()
 		print(random)
 
 func gennumbers() -> int:
-		var random = rng.randi_range(0, 15)
+		random = rng.randi_range(0, 15)
 		if random in numbers:
-			gennumbers()
-			print(numbers)
+			return gennumbers()
 		else:
 			numbers.append(random)
 			return random
