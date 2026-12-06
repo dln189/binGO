@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://1sndk1u16ba0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pft38"]
+bg_color = Color(0.90328264, 0.8964123, 0.86076367, 1)
+
+[node name="Control" type="Control" unique_id=1065490410]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Panel" type="Panel" parent="." unique_id=835718865]
+layout_mode = 0
+offset_right = 400.0
+offset_bottom = 400.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=824671501]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+metadata/_edit_use_anchors_ = true
+
+[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732]
+layout_mode = 2
+columns = 5
+
+[node name="Panel" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1108093916]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel2" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=604843251]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel3" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1179901324]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel4" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1092975781]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel5" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=797167364]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel6" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1097921936]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel7" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=93492931]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel8" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=913658513]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel9" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=948093478]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel10" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2058280736]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel11" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=576705796]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel12" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1045140605]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel13" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=356541706]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel14" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=621262375]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel15" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1440586972]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel16" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1537105173]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel17" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=305039067]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel18" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=493881326]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel19" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1738680201]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel20" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=2062783432]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel21" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1665356271]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel22" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1037336932]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel23" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=1707441859]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel24" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=156468890]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
+
+[node name="Panel25" type="Panel" parent="Panel/MarginContainer/GridContainer" unique_id=107704047]
+custom_minimum_size = Vector2(8, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_pft38")
