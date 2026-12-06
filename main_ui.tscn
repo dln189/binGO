@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bpmd18gkr4hlj"]
+
+[ext_resource type="Texture2D" uid="uid://dxncwhfd8di8j" path="res://Preview.png" id="1_2ppmm"]
+
+[node name="MainUI" type="Control" unique_id=82220647]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1158649533]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="MarginContainer" unique_id=602390472]
+custom_minimum_size = Vector2(50, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="BGcolor" type="ColorRect" parent="MarginContainer" unique_id=930992101]
+layout_mode = 2
+color = Color(0.75686276, 1, 1, 0.12156863)
+
+[node name="NinePatchRect" type="NinePatchRect" parent="MarginContainer/BGcolor" unique_id=137898669]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_2ppmm")
+region_rect = Rect2(103, 79, 28, 578.8884)
+patch_margin_bottom = 551
