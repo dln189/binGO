@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://c0b2xrqo7vlej"]
+
+[ext_resource type="PackedScene" uid="uid://1sndk1u16ba0" path="res://Scenes/bingoboard.tscn" id="1_5ervl"]
+
+[node name="Node2D" type="Node2D" unique_id=1146217752]
+
+[node name="Control" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
+offset_left = 361.0
+offset_top = 76.0
+offset_right = 401.0
+offset_bottom = 116.0
