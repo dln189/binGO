@@ -38,7 +38,7 @@ func _ready() -> void:
 
 
 func gennumbersB() -> int:
-		random = rng.randi_range(0, 15)
+		random = rng.randi_range(1, 15)
 		if random in numbers:
 			return gennumbersB()
 		else:

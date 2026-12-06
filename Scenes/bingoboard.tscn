@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://ba7obfp84ijfr" path="res://Scripts/grid_container.gd" id="1_fb4eq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ai6g8"]
-bg_color = Color(0.91220874, 0.34408328, 0.33251745, 1)
+bg_color = Color(0.88393587, 0.31081653, 0.2719036, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8tn5n"]
 bg_color = Color(0.86072, 0.8587544, 0.8237743, 1)
@@ -17,13 +17,24 @@ offset_bottom = 40.0
 [node name="Panel" type="Panel" parent="." unique_id=835718865]
 layout_mode = 0
 offset_right = 400.0
-offset_bottom = 400.0
+offset_bottom = 489.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
+
+[node name="Label" type="Label" parent="Panel" unique_id=999982397]
+layout_mode = 0
+offset_left = 6.0
+offset_top = -10.0
+offset_right = 404.0
+offset_bottom = 157.0
+theme_override_font_sizes/font_size = 80
+text = "B  I  N G O"
 
 [node name="MarginContainer" type="MarginContainer" parent="Panel" unique_id=824671501]
 layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
+anchors_preset = -1
+anchor_left = -0.00125
+anchor_top = 0.1799591
+anchor_right = 1.00125
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2

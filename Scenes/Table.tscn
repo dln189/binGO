@@ -5,7 +5,7 @@
 [node name="Node2D" type="Node2D" unique_id=1146217752]
 
 [node name="Control" parent="." unique_id=1065490410 instance=ExtResource("1_5ervl")]
-offset_left = 359.0
-offset_top = 124.0
-offset_right = 399.0
-offset_bottom = 164.0
+offset_left = 340.0
+offset_top = 66.0
+offset_right = 380.0
+offset_bottom = 106.0
