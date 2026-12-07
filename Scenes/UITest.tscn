@@ -11,7 +11,7 @@ texture_margin_right = 5.0
 texture_margin_bottom = 3.0
 region_rect = Rect2(626, 230, 12, 4)
 
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_auffq"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_bnrbj"]
 texture = ExtResource("1_auffq")
 region_rect = Rect2(709, 164, 22, 24)
 
@@ -19,10 +19,41 @@ region_rect = Rect2(709, 164, 22, 24)
 texture = ExtResource("1_auffq")
 region_rect = Rect2(741, 166, 22, 22)
 
-[sub_resource type="Gradient" id="Gradient_vg7xi"]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_auffq"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(773, 132, 22, 24)
 
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_r88np"]
-gradient = SubResource("Gradient_vg7xi")
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_x3asf"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(645, 68, 22, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_d338q"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(677, 70, 22, 22)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3gp53"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(837, 132, 22, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_nwdj6"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(869, 134, 22, 22)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_y56pp"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(645, 132, 22, 24)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_thdut"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(677, 134, 22, 22)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_5rbd5"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(839, 5, 18, 20)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_4q8n8"]
+texture = ExtResource("1_auffq")
+region_rect = Rect2(871, 7, 18, 18)
 
 [node name="UiTest" type="Control" unique_id=56669028]
 layout_mode = 3
@@ -32,7 +63,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MainUI" type="MarginContainer" parent="." unique_id=1872873598 node_paths=PackedStringArray("menu_screen", "open_menu_screen")]
+[node name="MainUI" type="MarginContainer" parent="." unique_id=1872873598 node_paths=PackedStringArray("menu_screen", "open_menu_screen", "help_menu_screen", "settings_menu_screen")]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -42,6 +73,8 @@ grow_vertical = 2
 script = ExtResource("1_vg7xi")
 menu_screen = NodePath("BaseMenu")
 open_menu_screen = NodePath("BaseMenuOpenContainer")
+help_menu_screen = NodePath("HelpMenuContainer")
+settings_menu_screen = NodePath("SettingsMenuContainer")
 
 [node name="BaseMenu" type="VBoxContainer" parent="MainUI" unique_id=153720303]
 visible = false
@@ -100,12 +133,12 @@ theme_override_constants/separation = 10
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Button" type="Button" parent="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/TopBoxContainer" unique_id=1935034461]
+[node name="ToggleHelpMenuButton" type="Button" parent="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/TopBoxContainer" unique_id=1935034461]
 custom_minimum_size = Vector2(60, 60)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_styles/normal = SubResource("StyleBoxTexture_auffq")
+theme_override_styles/normal = SubResource("StyleBoxTexture_bnrbj")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_vg7xi")
 theme_override_styles/hover = SubResource("StyleBoxTexture_vg7xi")
 
@@ -122,14 +155,14 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_vg7xi")
 layout_mode = 2
 theme_override_constants/separation = 10
 
-[node name="Button" type="Button" parent="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/BottomButtonContainer" unique_id=522384959]
+[node name="ToggleSettingsMenuButton" type="Button" parent="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/BottomButtonContainer" unique_id=522384959]
 custom_minimum_size = Vector2(60, 60)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
-theme_override_styles/normal = SubResource("StyleBoxTexture_auffq")
-theme_override_styles/pressed = SubResource("StyleBoxTexture_vg7xi")
-theme_override_styles/hover = SubResource("StyleBoxTexture_vg7xi")
+theme_override_styles/normal = SubResource("StyleBoxTexture_x3asf")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_d338q")
+theme_override_styles/hover = SubResource("StyleBoxTexture_d338q")
 
 [node name="Button2" type="Button" parent="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/BottomButtonContainer" unique_id=990072395]
 custom_minimum_size = Vector2(60, 60)
@@ -178,12 +211,13 @@ theme_override_styles/hover = SubResource("StyleBoxTexture_5brml")
 [node name="seperator2" type="Control" parent="MainUI/BaseMenuOpenContainer" unique_id=477018225]
 layout_mode = 2
 
-[node name="HelpMenu" type="MarginContainer" parent="MainUI" unique_id=1062688914]
+[node name="HelpMenuContainer" type="MarginContainer" parent="MainUI" unique_id=1717373170]
+visible = false
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 
-[node name="NinePatchRect" type="NinePatchRect" parent="MainUI/HelpMenu" unique_id=1130956538]
+[node name="NinePatchRect" type="NinePatchRect" parent="MainUI/HelpMenuContainer" unique_id=1427552002]
 custom_minimum_size = Vector2(300, 400)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -195,74 +229,197 @@ patch_margin_top = 5
 patch_margin_right = 5
 patch_margin_bottom = 5
 
-[node name="Title" type="HBoxContainer" parent="MainUI/HelpMenu" unique_id=1665463597]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 0
-theme_override_constants/separation = 48
-
-[node name="Control" type="Control" parent="MainUI/HelpMenu/Title" unique_id=861794589]
-layout_mode = 2
-
-[node name="Label" type="Label" parent="MainUI/HelpMenu/Title" unique_id=119658386]
-custom_minimum_size = Vector2(250, 30)
-layout_mode = 2
-size_flags_horizontal = 4
-theme_override_constants/outline_size = 5
-theme_override_font_sizes/font_size = 30
-text = "How to Play"
-autowrap_mode = 3
-
-[node name="MarginContainer" type="MarginContainer" parent="MainUI/HelpMenu" unique_id=1430569238]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_constants/margin_left = 20
-theme_override_constants/margin_top = 20
-theme_override_constants/margin_right = 20
-theme_override_constants/margin_bottom = 20
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/HelpMenu/MarginContainer" unique_id=1574015826]
+[node name="Title" type="HBoxContainer" parent="MainUI/HelpMenuContainer" unique_id=2041447934]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 theme_override_constants/separation = 0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/HelpMenu/MarginContainer/VBoxContainer" unique_id=427379358]
-layout_mode = 2
-theme_override_constants/separation = -47
-
-[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/HelpMenu/MarginContainer/VBoxContainer/HBoxContainer" unique_id=548262264]
+[node name="EditDistanceFromSide" type="Control" parent="MainUI/HelpMenuContainer/Title" unique_id=601797342]
 layout_mode = 2
 
-[node name="HelpDisplay" type="Label" parent="MainUI/HelpMenu/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=2018477249]
-custom_minimum_size = Vector2(180, 30)
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/HelpMenuContainer/Title" unique_id=1362620412]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="EditDistanceFromTop" type="Control" parent="MainUI/HelpMenuContainer/Title/VBoxContainer" unique_id=347662045]
+layout_mode = 2
+
+[node name="TitleText" type="Label" parent="MainUI/HelpMenuContainer/Title/VBoxContainer" unique_id=1690503401]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 31
+text = "How To Play"
+
+[node name="MarginContainer2" type="MarginContainer" parent="MainUI/HelpMenuContainer" unique_id=602552736]
+layout_mode = 2
+theme_override_constants/margin_left = 22
+theme_override_constants/margin_top = 62
+theme_override_constants/margin_right = 25
+theme_override_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/HelpMenuContainer/MarginContainer2" unique_id=1517406680]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MainUI/HelpMenuContainer/MarginContainer2/VBoxContainer" unique_id=350627013]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 16
+text = "Lorem ipsum dolor sit amet, nebula quartz ember willow cascade velvet horizon ember drift oakline prism echo lantern meadow ripple cobalt whisper juniper mosaic tide velvet amber skyline pebble cedar bloom orbit canyon whisper glacier velvet thistle compass ember meadow quartz ripple lantern grove sapphire drift horizon willow cobalt prism tide echo mosaic."
+autowrap_mode = 3
+
+[node name="ExitButton" type="VBoxContainer" parent="MainUI/HelpMenuContainer" unique_id=580829313]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MainUI/HelpMenuContainer/ExitButton" unique_id=1323081871]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = -12
+theme_override_constants/margin_right = -12
+
+[node name="ToggleHelpMenuButton" type="Button" parent="MainUI/HelpMenuContainer/ExitButton/MarginContainer" unique_id=784132205]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_3gp53")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nwdj6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nwdj6")
+
+[node name="SettingsMenuContainer" type="MarginContainer" parent="MainUI" unique_id=270256018]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="NinePatchRect" type="NinePatchRect" parent="MainUI/SettingsMenuContainer" unique_id=533695277]
+custom_minimum_size = Vector2(300, 400)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 1
+texture = ExtResource("1_auffq")
+region_rect = Rect2(107, 107, 26, 26)
+patch_margin_left = 5
+patch_margin_top = 5
+patch_margin_right = 5
+patch_margin_bottom = 5
+
+[node name="SettingsMenuMargin" type="MarginContainer" parent="MainUI/SettingsMenuContainer" unique_id=1980659823]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 20
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin" unique_id=125851294]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
-theme_override_constants/outline_size = 5
-theme_override_font_sizes/font_size = 15
-text = "How to play How to play 
-How to play How to play 
-How to play How to play "
+theme_override_constants/separation = 0
 
-[node name="HelpDisplay2" type="Label" parent="MainUI/HelpMenu/MarginContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1034011752]
+[node name="Control" type="Control" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/HBoxContainer" unique_id=285660531]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/HBoxContainer" unique_id=752199521]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 0
+
+[node name="Control" type="Control" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/HBoxContainer/VBoxContainer" unique_id=650365895]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/HBoxContainer/VBoxContainer" unique_id=1947046897]
 custom_minimum_size = Vector2(250, 0)
 layout_mode = 2
 size_flags_horizontal = 4
-size_flags_vertical = 0
 theme_override_constants/outline_size = 5
-theme_override_font_sizes/font_size = 15
-text = "How to play How to play How to play How to play How to play How to play How to play How to play How to play How to play How to play How to play How to play How to play "
+theme_override_font_sizes/font_size = 30
+text = "Settings Page"
+horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="TextureRect" type="TextureRect" parent="MainUI/HelpMenu/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1394780051]
-custom_minimum_size = Vector2(100, 100)
+[node name="imgboxmargin" type="MarginContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin" unique_id=789036027]
+layout_mode = 2
+theme_override_constants/margin_top = 235
+theme_override_constants/margin_bottom = 1
+
+[node name="ButtonContainer" type="VBoxContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin" unique_id=177061055]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="Control" type="Control" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin/ButtonContainer" unique_id=1211320505]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin/ButtonContainer" unique_id=781387481]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 20
+
+[node name="Control" type="Control" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin/ButtonContainer/HBoxContainer" unique_id=2028032874]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ToggleAudioSettings" type="Button" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin/ButtonContainer/HBoxContainer" unique_id=1435843335]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_y56pp")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_thdut")
+theme_override_styles/hover = SubResource("StyleBoxTexture_thdut")
+
+[node name="ToggleFullScreen" type="Button" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/imgboxmargin/ButtonContainer/HBoxContainer" unique_id=766251530]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_3gp53")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_nwdj6")
+theme_override_styles/hover = SubResource("StyleBoxTexture_nwdj6")
+
+[node name="InfoMargin" type="MarginContainer" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin" unique_id=1778705825]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/margin_top = 50
+
+[node name="Label" type="Label" parent="MainUI/SettingsMenuContainer/SettingsMenuMargin/InfoMargin" unique_id=1071182494]
 layout_mode = 2
 size_flags_vertical = 0
-texture = SubResource("GradientTexture2D_r88np")
-expand_mode = 1
-stretch_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "Lorem ipsum dolor sit amet, nebula quartz ember willow cascade velvet horizon ember drift oakline prism echo lantern meadow ripple cobalt whisper juniper mosaic tide velvet amber skyline pebble cedar bloom orbit canyon whisper glacier velvet thistle compass ember meadow quartz ripple lantern grove sapphire drift horizon willow cobalt prism tide echo mosaic."
+autowrap_mode = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MainUI/SettingsMenuContainer" unique_id=894971443]
+layout_mode = 2
+size_flags_horizontal = 8
+size_flags_vertical = 0
+theme_override_constants/margin_top = 15
+theme_override_constants/margin_right = 15
+
+[node name="ToggleSettingsMenuButton" type="Button" parent="MainUI/SettingsMenuContainer/MarginContainer" unique_id=1434096776]
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/normal = SubResource("StyleBoxTexture_5rbd5")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_4q8n8")
+theme_override_styles/hover = SubResource("StyleBoxTexture_4q8n8")
 
 [connection signal="pressed" from="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/ToggleMenuButton" to="MainUI" method="_on_toggle_menu_button_pressed"]
+[connection signal="pressed" from="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/TopBoxContainer/ToggleHelpMenuButton" to="MainUI" method="_on_toggle_help_menu_button_pressed"]
+[connection signal="pressed" from="MainUI/BaseMenu/BaseMenuScreen/VBoxContainer/Fancy_sprite_holder/Margin_in_img/ButtonContainer/BottomButtonContainer/ToggleSettingsMenuButton" to="MainUI" method="_on_toggle_settings_menu_button_pressed"]
 [connection signal="pressed" from="MainUI/BaseMenuOpenContainer/ToggleMenuButton" to="MainUI" method="_on_toggle_menu_button_pressed"]
+[connection signal="pressed" from="MainUI/HelpMenuContainer/ExitButton/MarginContainer/ToggleHelpMenuButton" to="MainUI" method="_on_toggle_help_menu_button_pressed"]
+[connection signal="pressed" from="MainUI/SettingsMenuContainer/MarginContainer/ToggleSettingsMenuButton" to="MainUI" method="_on_toggle_settings_menu_button_pressed"]
