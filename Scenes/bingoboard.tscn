@@ -63,8 +63,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button1" unique_id=1622452686]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button1/Button" unique_id=1622452686]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button2" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=145204170]
@@ -79,8 +82,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button2" unique_id=1860596224]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button2/Button" unique_id=1860596224]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button3" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=190065645]
@@ -95,8 +101,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button3" unique_id=632601995]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button3/Button" unique_id=632601995]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button4" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=793241376]
@@ -450,3 +459,6 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 [node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button24" unique_id=1972411118]
 layout_mode = 2
 texture = ExtResource("3_6cwex")
+
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button1/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button2/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed2"]

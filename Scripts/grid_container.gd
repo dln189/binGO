@@ -77,5 +77,22 @@ func gennumbersO() -> int:
 			return random
 
 func _process(delta: float) -> void:
+	print(LabelGlobal.callednumbers)
 	pass
  
+
+
+func _on_button_pressed() -> void:
+	var thisbutton = $Button1/Button
+	var cross = $Button1/Button/TextureRect
+	print(LabelGlobal.callednumbers)
+	if thisbutton.text in LabelGlobal.callednumbers:
+		cross.visible = true
+		print("Worked")
+	else:
+		print("Non existant")
+
+
+func _on_button_pressed2() -> void:
+	var cross = $Button2/Button/TextureRect
+	cross.visible = true
