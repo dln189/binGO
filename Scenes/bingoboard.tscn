@@ -46,10 +46,11 @@ theme_override_constants/margin_right = 5
 theme_override_constants/margin_bottom = 5
 metadata/_edit_use_anchors_ = true
 
-[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732]
+[node name="GridContainer" type="GridContainer" parent="Panel/MarginContainer" unique_id=1812014732 node_paths=PackedStringArray("bingomessage")]
 layout_mode = 2
 columns = 5
 script = ExtResource("1_fb4eq")
+bingomessage = NodePath("../../BingoMessage")
 
 [node name="Button1" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1888782821]
 layout_mode = 2
@@ -525,6 +526,17 @@ layout_mode = 0
 offset_right = 75.0
 offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
+
+[node name="BingoMessage" type="Label" parent="Panel" unique_id=239878279]
+visible = false
+layout_mode = 0
+offset_left = 34.0
+offset_top = 229.0
+offset_right = 377.0
+offset_bottom = 366.0
+theme_override_colors/font_color = Color(0.66130006, 0.5809445, 0.16868545, 1)
+theme_override_font_sizes/font_size = 84
+text = "BINGO!!!"
 
 [connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button1/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed"]
 [connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button2/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed2"]
