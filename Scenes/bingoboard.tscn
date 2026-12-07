@@ -120,8 +120,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button4" unique_id=279466981]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button4/Button" unique_id=279466981]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button5" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=815239704]
@@ -136,8 +139,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button5" unique_id=1126125465]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button5/Button" unique_id=1126125465]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button6" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1878521407]
@@ -152,8 +158,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button6" unique_id=1325255730]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button6/Button" unique_id=1325255730]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button7" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1434724059]
@@ -168,8 +177,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button7" unique_id=501297322]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button7/Button" unique_id=501297322]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button8" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1831185802]
@@ -184,8 +196,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button8" unique_id=1594554061]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button8/Button" unique_id=1594554061]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button9" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1546207026]
@@ -200,8 +215,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button9" unique_id=1055418305]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button9/Button" unique_id=1055418305]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button10" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1395005129]
@@ -216,8 +234,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button10" unique_id=998604638]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button10/Button" unique_id=998604638]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button11" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=621268145]
@@ -232,8 +253,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button11" unique_id=1240602176]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button11/Button" unique_id=1240602176]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button12" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=288520459]
@@ -248,8 +272,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button12" unique_id=42334663]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button12/Button" unique_id=42334663]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button25" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=287217715]
@@ -264,8 +291,11 @@ theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 text = "Free
 Space"
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button25" unique_id=1920080658]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button25/Button" unique_id=1920080658]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button13" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=476734335]
@@ -280,8 +310,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button13" unique_id=1428434618]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button13/Button" unique_id=1428434618]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button14" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1492143801]
@@ -296,8 +329,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button14" unique_id=507466952]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button14/Button" unique_id=507466952]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button15" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=719776996]
@@ -312,8 +348,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button15" unique_id=1958544243]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button15/Button" unique_id=1958544243]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button16" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=556835180]
@@ -328,8 +367,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button16" unique_id=946580970]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button16/Button" unique_id=946580970]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button17" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1868346177]
@@ -344,8 +386,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button17" unique_id=1006262047]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button17/Button" unique_id=1006262047]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button18" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1398236524]
@@ -360,8 +405,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button18" unique_id=453594109]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button18/Button" unique_id=453594109]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button19" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1522654417]
@@ -376,8 +424,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button19" unique_id=835089775]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button19/Button" unique_id=835089775]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button20" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=922654064]
@@ -392,8 +443,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button20" unique_id=1739754417]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button20/Button" unique_id=1739754417]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button21" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1485264221]
@@ -408,8 +462,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button21" unique_id=715531148]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button21/Button" unique_id=715531148]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button22" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1516006967]
@@ -424,8 +481,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button22" unique_id=1947565582]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button22/Button" unique_id=1947565582]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button23" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1750182631]
@@ -440,8 +500,11 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button23" unique_id=763357992]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button23/Button" unique_id=763357992]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [node name="Button24" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1363855977]
@@ -456,9 +519,35 @@ theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxTexture_nwdj6")
 
-[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button24" unique_id=1972411118]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Panel/MarginContainer/GridContainer/Button24/Button" unique_id=1972411118]
+visible = false
+layout_mode = 0
+offset_right = 75.0
+offset_bottom = 75.0
 texture = ExtResource("3_6cwex")
 
 [connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button1/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed"]
 [connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button2/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed2"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button3/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed3"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button4/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed4"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button5/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed5"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button6/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed6"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button7/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed7"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button8/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed8"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button9/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed9"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button10/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed10"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button11/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed11"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button12/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed12"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button25/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed25"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button13/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed13"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button14/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed14"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button15/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed15"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button16/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed16"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button17/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed17"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button18/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed18"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button19/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed19"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button20/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed20"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button21/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed21"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button22/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed22"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button23/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed23"]
+[connection signal="pressed" from="Panel/MarginContainer/GridContainer/Button24/Button" to="Panel/MarginContainer/GridContainer" method="_on_button_pressed24"]

@@ -4,51 +4,68 @@ var rng = RandomNumberGenerator.new()
 var colom
 var call
 var called = []
+var calledvers2 = []
 var callednumbers = []
+var check1 = 0
+var check2 = 0
+var check3 = 0
+var check4 = 0
+var check5 = 0
+var totalchecks = 0
+var active = true
 
 func _process(delta) -> void:
-	pass 
+	print(calledvers2)
+
 
 func _on_timer_timeout() -> void:
-	pass # Replace with function body.
-	colom = rng.randi_range(1, 2)
-	if colom == 1:
-		call = rng.randi_range(1, 15)
-		LabelGlobal.callednumbers.append(call)
+	if totalchecks <5:
+		if totalchecks == 5:
+			print("All numbers have been called!")
+			active = false
+		call = rng.randi_range(1, 75)
 		if called.has(call):
 			_on_timer_timeout()
 		else:
-			text = str(call)+"B"
-			called.append(call)
-	if colom == 2:
-		call = rng.randi_range(16, 30)
-		LabelGlobal.callednumbers.append(call)
-		if called.has(call):
-			_on_timer_timeout()
-		else:
-			text = str(call)+"I"
-			called.append(call)
-	if colom == 3:
-		call = rng.randi_range(31, 45)
-		LabelGlobal.callednumbers.append(call)
-		if called.has(call):
-			_on_timer_timeout()
-		else:
-			text = str(call)+"N"
-			called.append(call)
-	if colom == 4:
-		call = rng.randi_range(46, 60)
-		LabelGlobal.callednumbers.append(call)
-		if called.has(call):
-			_on_timer_timeout()
-		else:
-			text = str(call)+"G"
-			called.append(call)
-	if colom == 5:
-		call = rng.randi_range(61, 75)
-		LabelGlobal.callednumbers.append(call)
-		if called.has(call):
-			_on_timer_timeout()
-		else:
-			text = str(call)+"O"
-			called.append(call)
+			if call <= 15:
+				check1 = check1 + 1
+				if check1 == 15:
+					totalchecks = totalchecks + 1
+				text = str(call)+"B"
+				LabelGlobal.callednumbers.append(call)
+				called.append(call)
+				calledvers2.append(text)
+			elif call <= 30:
+				check2 = check2 + 1
+				if check2 == 15:
+					totalchecks = totalchecks + 1
+				text = str(call)+"I"
+				LabelGlobal.callednumbers.append(call)
+				called.append(call)
+				calledvers2.append(text)
+			elif call <= 45:
+				check3 = check3 + 1
+				if check3 == 15:
+					totalchecks = totalchecks + 1
+				text = str(call)+"N"
+				LabelGlobal.callednumbers.append(call)
+				called.append(call)
+				calledvers2.append(text)
+			elif call <= 60:
+				check4 = check4 + 1
+				if check4 == 15:
+					totalchecks = totalchecks + 1
+				text = str(call)+"G"
+				LabelGlobal.callednumbers.append(call)
+				called.append(call)
+				calledvers2.append(text)
+			elif call <= 75:
+				check5 = check5 + 1
+				if check5 == 15:
+					totalchecks = totalchecks + 1
+				text = str(call)+"O"
+				LabelGlobal.callednumbers.append(call)
+				called.append(call)
+				calledvers2.append(text)
+			else: 
+				print("something went wrong, invalid call number")
