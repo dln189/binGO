@@ -15,7 +15,7 @@ var totalchecks = 0
 var active = true
 
 func _process(delta) -> void:
-	print(calledvers2)
+	pass
 
 
 func _on_timer_timeout() -> void:
