@@ -4,23 +4,22 @@ var numbers = []
 var random = 0
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass 
-	
+	rng.randomize()
 	var buttons = get_children()
 	
 	for i in range(5):
 		var number = gennumbersB()
-		var button = buttons[i * 5]
+		var button = buttons[i * 5].get_node("Button")
 		button.text = str(number)
 		
 	for i in range(5):
 		var number = gennumbersI()
-		var button = buttons[(i * 5)+1]
+		var button = buttons[(i * 5)+1].get_node("Button")
 		button.text = str(number)
 
 	for i in range(5):
 		var number = gennumbersN()
-		var button = buttons[(i * 5)+2]
+		var button = buttons[(i * 5)+2].get_node("Button")
 		if i == 2:
 			button.text = "Free Space"
 		else:
@@ -28,12 +27,12 @@ func _ready() -> void:
 		
 	for i in range(5):
 		var number = gennumbersG()
-		var button = buttons[(i * 5)+3]
+		var button = buttons[(i * 5)+3].get_node("Button")
 		button.text = str(number)
 		
 	for i in range(5):
 		var number = gennumbersO()
-		var button = buttons[(i * 5)+4]
+		var button = buttons[(i * 5)+4].get_node("Button")
 		button.text = str(number)
 
 
