@@ -3,7 +3,9 @@ var rng = RandomNumberGenerator.new()
 var numbers = []
 var random = 0
 var completesquares = []
+var comparray = []
 var bingo = false
+
 @export var bingomessage = Label
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,7 +13,7 @@ func _ready() -> void:
 	var buttons = get_children()
 
 
-	for i in range(5):
+	for i in range(5): 
 		var number = gennumbersB()
 		var button = buttons[i * 5]
 		button.text = str(number)
@@ -43,8 +45,58 @@ func _ready() -> void:
 		if button is Button:
 			button.pressed.connect(button_toggled.bind(button))
 
+
+
 func button_toggled(button: Button) -> void:
-	print(button.text)
+	var pos = button.get_index()
+	var anim = button.get_node("AnimatedSprite2D")
+	if button.button_pressed:
+		completesquares.append(int(button.text))
+		#free space is 0, need to write that into called by default!
+		comparray.append(pos)
+		anim.visible = true
+		anim.play("cross")
+	else:
+		completesquares.erase(int(button.text))
+		comparray.erase(pos)
+		anim.stop()
+		anim.frame = 0
+		anim.visible = false
+		
+func _on_button_pressed() -> bool:
+	# this is set up so a player can get multiple bingos so I was thinking they
+	# can get a bonus if they have multiple, e.g a horizontal and vertical through the middle lines 
+	var horizontalpossiblebingos = [[0, 1, 2, 3, 4], [5, 6, 7, 8, 9], [10, 11, 12, 13, 14],
+	[15, 16, 17, 18, 19], [20, 21, 22, 23, 24]]
+	var verticalpossiblebingos = [[0, 5, 10, 15, 20], [1, 6, 11, 16, 21], 
+	[2, 7, 12, 17, 22], [3, 8, 13, 18, 23], [4, 9, 14, 19, 24]]
+	var diagonalpossiblebingos = [[0, 6, 12, 18, 24], [4, 8, 12, 16, 20]]
+	for possiblehorizontalwinninglines in horizontalpossiblebingos:
+		if possiblehorizontalwinninglines.all(comparray.has) and real_bingo(possiblehorizontalwinninglines):
+			print("Bababababababingoooooo! horizontally!")
+			var horizontalbingo = true # probably gotta make this global later
+			bingo = true
+		
+	for possibleverticalwinninglines in verticalpossiblebingos:
+		if possibleverticalwinninglines.all(comparray.has) and real_bingo(possibleverticalwinninglines):
+			print("Bababababababingoooooo! vertically!")
+			var verticalbingo = true # probably gotta make this global later
+			bingo = true
+	for possiblediagonalwinninglines in diagonalpossiblebingos:
+		if possiblediagonalwinninglines.all(comparray.has) and real_bingo(possiblediagonalwinninglines):
+			print("Bababababababingoooooo! diagonally!")
+			var diagonalbingo = true # probably gotta make this global later
+			bingo = true
+	return bingo
+
+func real_bingo(line: Array) -> bool:
+	for pos in line:
+		var btn = get_child(pos)
+		var ball_number = int(btn.text)
+		if not (ball_number in LabelGlobal.callednumbers):
+			return false
+	return true
+
 
 func gennumbersB() -> int:
 		random = rng.randi_range(1, 15)
