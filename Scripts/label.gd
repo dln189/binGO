@@ -5,7 +5,7 @@ var colom
 var call
 var called = []
 var calledvers2 = []
-var callednumbers = [0]
+var callednumbers = []
 var check1 = 0
 var check2 = 0
 var check3 = 0

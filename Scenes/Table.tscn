@@ -14,7 +14,7 @@ offset_bottom = 106.0
 [node name="Label" type="Label" parent="." unique_id=915648063]
 offset_right = 40.0
 offset_bottom = 23.0
-theme_override_font_sizes/font_size = 57
+theme_override_font_sizes/font_size = 40
 script = ExtResource("2_ab3gw")
 
 [node name="Timer" type="Timer" parent="Label" unique_id=24042838]
