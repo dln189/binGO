@@ -86,7 +86,6 @@ func gennumbersO() -> int:
 			numbers.append(random)
 			return random
  
-<<<<<<< Updated upstream
 
 
 	# What im thinking for checking for bingo is we make a bunch of arrays 
@@ -94,5 +93,3 @@ func gennumbersO() -> int:
 	# we make an array for ticked boxes and it checks if the array
 	# matches a winning array. Prob only gonna start tonight so feel
 	# free to continue this tmrw if its not done and u got some ideas
-=======
->>>>>>> Stashed changes
