@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dh1vte2b2s4n2"
-path="res://.godot/imported/Cross.png.png-fb595ec3463f1a3984694a2576376cf6.ctex"
+uid="uid://dtvqvngabdmhh"
+path="res://.godot/imported/Cross.png.png-954633124c9428ea43ff5450245990a1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Cross.png.png"
-dest_files=["res://.godot/imported/Cross.png.png-fb595ec3463f1a3984694a2576376cf6.ctex"]
+source_file="res://SpritesTemp/Cross.png.png"
+dest_files=["res://.godot/imported/Cross.png.png-954633124c9428ea43ff5450245990a1.ctex"]
 
 [params]
 
