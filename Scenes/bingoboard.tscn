@@ -228,13 +228,6 @@ offset_right = 400.0
 offset_bottom = 489.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ai6g8")
 
-[node name="Button" type="Button" parent="Panel" unique_id=844812615]
-layout_mode = 0
-offset_left = 3.0
-offset_top = 5.0
-offset_right = 395.0
-offset_bottom = 87.0
-
 [node name="Label" type="Label" parent="Panel" unique_id=999982397]
 layout_mode = 0
 offset_left = 6.0
@@ -265,8 +258,7 @@ columns = 5
 script = ExtResource("1_fb4eq")
 bingomessage = NodePath("../../BingoMessage")
 
-[node name="Button" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=222860001]
-custom_minimum_size = Vector2(75, 75)
+[node name="Button1" type="MarginContainer" parent="Panel/MarginContainer/GridContainer" unique_id=1888782821]
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
@@ -539,7 +531,7 @@ scale = Vector2(1.171875, 1.171875)
 sprite_frames = SubResource("SpriteFrames_6sj1v")
 animation = &"cross"
 
-[node name="Button21" type="Button" parent="Panel/MarginContainer/GridContainer" unique_id=1161842777]
+[node name="Button" type="Button" parent="Panel/MarginContainer/GridContainer/Button5" unique_id=1333034632]
 custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
